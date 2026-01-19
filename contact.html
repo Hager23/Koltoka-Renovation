@@ -1,0 +1,143 @@
+<!-- =========================
+START: contact.html
+========================= -->
+<!doctype html>
+<html lang="en-NZ">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="format-detection" content="telephone=no" />
+
+  <title>Contact | Kolotoka Renovation & Maintenance Limited</title>
+  <meta name="description" content="Contact Kolotoka in Christchurch. Call, email, or send a message." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body class="glass-on">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg-aurora"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <header class="hdr" id="top">
+    <div class="container hdr-inner">
+      <a class="brand" href="./index.html" aria-label="Kolotoka home">
+        <img class="brand-logo" src="./logo-dark.png" alt="Kolotoka Renovation &amp; Maintenance Limited">
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./projects.html">Projects</a>
+        <a class="is-active" href="./contact.html" aria-current="page">Contact</a>
+      </nav>
+
+      <div class="hdr-cta">
+        <a class="btn btn-ghost hide-sm" href="tel:0224597447">Call</a>
+        <a class="btn btn-solid" href="./index.html#quote">Free Quote</a>
+        <button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mnav" id="mnav" hidden>
+      <div class="container mnav-inner glass">
+        <a class="mnav-link" href="./index.html">Home</a>
+        <a class="mnav-link" href="./projects.html">Projects</a>
+        <a class="mnav-link" href="./contact.html">Contact</a>
+        <div class="mnav-actions">
+          <a class="btn btn-ghost" href="tel:0224597447">Call</a>
+          <a class="btn btn-solid" href="./index.html#quote">Free Quote</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="sec-head">
+          <h1>Contact</h1>
+          <p>Call, email, or send a message below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass panel">
+            <h2>Direct</h2>
+            <div class="kv">
+              <div><span>Phone</span><a href="tel:0224597447">022 459 7447</a></div>
+              <div><span>Email</span><a href="mailto:jamesvailea1977@gmail.com">jamesvailea1977@gmail.com</a></div>
+              <div><span>Address</span><div>11 Mcsaveneys Road, Marshland, Christchurch 8051</div></div>
+              <div><span>Facebook</span><a href="https://www.facebook.com/profile.php?id=61558371239383" target="_blank" rel="noopener">Message us</a></div>
+            </div>
+
+            <div class="band-actions" style="margin-top:14px;">
+              <a class="btn btn-ghost" href="tel:0224597447">Call</a>
+              <a class="btn btn-solid" href="./index.html#quote">Free Quote</a>
+            </div>
+          </div>
+
+          <div class="glass panel">
+            <h2>Send a message</h2>
+
+            <form class="form" action="https://formspree.io/f/xojjqorr" method="POST">
+              <input type="hidden" name="_subject" value="New Contact Message — Kolotoka Website">
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="honeypot">
+
+              <div class="row2">
+                <label>
+                  <span>Name</span>
+                  <input name="name" required placeholder="Your name">
+                </label>
+                <label>
+                  <span>Phone (optional)</span>
+                  <input name="phone" placeholder="021 123 4567">
+                </label>
+              </div>
+
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" required placeholder="you@email.com">
+              </label>
+
+              <label>
+                <span>Message</span>
+                <textarea name="message" rows="6" required placeholder="How can we help?"></textarea>
+              </label>
+
+              <button class="btn btn-solid btn-full" type="submit">Send message</button>
+              <p class="fine">We’ll reply as soon as we can.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="ftr">
+      <div class="container glass ftr-inner">
+        <div>
+          <div class="ftr-brand">Kolotoka Renovation &amp; Maintenance Limited</div>
+          <div class="ftr-sub">Christchurch, New Zealand</div>
+        </div>
+        <div class="ftr-links">
+          <a href="./index.html">Home</a>
+          <a href="./projects.html">Projects</a>
+          <a href="#top">Top ↑</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
+<!-- =========================
+END: contact.html
+========================= -->
